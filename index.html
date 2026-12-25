@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>vyo — Proactive Study Coach</title>
+  <meta name="description" content="vyo is your proactive BYOK AI study & habit coach with smart reminders, focus timer, and coaching chat." />
+  <meta name="theme-color" content="#5B5BD6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0D0D14" media="(prefers-color-scheme: dark)" />
+  <!-- iOS Add to Home Screen -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="vyo" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Main View -->
+    <main id="main-content" class="main-content"></main>
+
+    <!-- Bottom Tab Bar -->
+    <nav id="tab-bar" class="tab-bar hidden" aria-label="Primary navigation">
+      <button class="tab-btn active" data-tab="today" aria-label="Today">
+        <span class="tab-icon">✦</span>
+        <span class="tab-label">Today</span>
+      </button>
+      <button class="tab-btn" data-tab="goals" aria-label="Goals">
+        <span class="tab-icon">⚑</span>
+        <span class="tab-label">Goals</span>
+      </button>
+      <button class="tab-btn" data-tab="focus" aria-label="Focus">
+        <span class="tab-icon">◔</span>
+        <span class="tab-label">Focus</span>
+      </button>
+      <button class="tab-btn" data-tab="coach" aria-label="Coach">
+        <span class="tab-icon">◌</span>
+        <span class="tab-label">Coach</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Generic Modal Container -->
+  <div id="modal-root" class="modal-backdrop hidden">
+    <div id="modal-sheet" class="modal-sheet" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
